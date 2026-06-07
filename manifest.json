@@ -1,0 +1,17 @@
+{
+  "modpackName": "LogicSet",
+  "version": "0.1.0",
+  "channel": "stable",
+  "downloadUrl": "https://github.com/SEU_USUARIO/LogicSet-modpack/releases/download/v0.1.0/logicset-modpack-0.1.0.zip",
+  "sha256": "TODO_SHA256",
+  "sizeBytes": 0,
+  "requiredLauncherVersion": "0.1.0",
+  "notes": "Initial LogicSet modpack manifest.",
+  "files": [
+    {
+      "relativePath": "mods/LogicSet.mod",
+      "sha256": "TODO_FILE_SHA256",
+      "sizeBytes": 0
+    }
+  ]
+}
